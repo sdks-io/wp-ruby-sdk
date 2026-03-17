@@ -1,0 +1,10 @@
+# reporting_settlement_research_api
+#
+# This file was automatically generated
+# by APIMATIC v3.0 ( https://www.apimatic.io ).
+
+module ReportingSettlementResearchApi
+  # Http response received.
+  class HttpResponse < CoreLibrary::HttpResponse
+  end
+end
